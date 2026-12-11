@@ -1,59 +1,38 @@
+## 👾 Me
 
-<h1 align="center">Hi 👋, I'm Your Name</h1>
+👋 I'm **Harshil Patel**, a full-stack developer passionate about building modern web applications and solving problems through code.
 
-<h3 align="center">Full Stack Developer | Software Developer</h3>
+💻 I enjoy turning ideas into real-world products, exploring new technologies, and building things that make a difference.
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;Next.js+Developer;Always+Learning+New+Things" />
-</p>
+🚀 Let's build something awesome together...
 
----
+- 📧 Reach me via: [**YOUR_EMAIL**](mailto\:YOUR_EMAIL)
+- 🌐 Portfolio: [**YOUR_PORTFOLIO**](YOUR_PORTFOLIO_URL)
+- 🤝 Connect with me: [**GitHub**](YOUR_GITHUB_URL) | [**LinkedIn**](YOUR_LINKEDIN_URL) | [**X**](YOUR_X_URL)
 
-### 🚀 About Me
+## ✍️ Skills
 
-- 💻 I'm a passionate Full Stack Developer.
-- 🌱 Currently learning and exploring new technologies.
-- 🔭 Working on interesting development projects.
-- 💬 Ask me about React, Next.js, Node.js and TypeScript.
-- 📫 Reach me at: your-email@example.com
+- **Programming**: TypeScript, JavaScript, HTML5, CSS3
+- **Frontend**: Next.js, React.js, Tailwind CSS, Framer Motion
+- **Backend**: Node.js, Next.js API Routes, REST APIs, Server Actions
+- **Databases**: PostgreSQL, Drizzle ORM, MongoDB
+- **Authentication & APIs**: NextAuth.js, Axios, API Integration
+- **Tools & DevOps**: Git, GitHub, Vercel, Linux, npm
 
-### 🛠️ Languages and Tools
+## 🚧 Projects
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,tailwind,git,github,mongodb,postgres,prisma" />
-</p>
+- **Vaayu Jewels** - Full-stack jewelry e-commerce platform built with Next.js, featuring product management, dynamic product pages, and a modern shopping experience.
+- **Competitive Programming Platform** - A DSA-focused platform integrating LeetCode and Codeforces profiles, contest tracking, problem-solving statistics, and a friends/community system.
+- **Contest Tracker** - A platform for tracking upcoming programming contests across competitive programming platforms.
+- **Developer Profile System** - A profile management system with social links, academic details, and integrated competitive programming accounts.
 
-### 📊 GitHub Statistics
+## ✍️ Work
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight" height="170" />
-</p>
-
-### 🔥 GitHub Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight" />
-</p>
-
-### 🤝 Connect With Me
-
-<p align="left">
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN">
-    LinkedIn
-  </a>
-  |
-  <a href="https://github.com/YOUR_USERNAME">
-    GitHub
-  </a>
-  |
-  <a href="mailto:your-email@example.com">
-    Email
-  </a>
-</p>
+- `curr` Building full-stack web applications using Next.js and TypeScript.
+- `curr` Developing and improving Vaayu Jewels.
+- `curr` Working on DSA and competitive programming integrations.
+- `curr` Exploring modern web technologies and improving development skills.
 
 ---
 
-<p align="center">
-  <i>Let's build something amazing together!</i>
-</p>
+\<p align="center">   \<i>Building, learning, and growing one commit at a time. 🚀\</i> \</p>
